@@ -46,5 +46,6 @@
 | Aakriti Singh| AakritiSingh05 | BV | BTBTC24128 |1|
 | Soham Agarwal| SohamSDA | IIIT V | 202452332 |1|
 
+| Sumit Jitendra Patil | sumitjp07 | Pimpri-Chinchwad University, Pune |   | 1 |
 <!-- ADD ABOVE THIS-->
 <!--example |P.Diddy | KoveLids |Reyansh College| IIT2024069| 0|>
